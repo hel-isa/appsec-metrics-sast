@@ -1,5 +1,7 @@
 # appsec-metrics-sast
 
+[![CI](https://github.com/hel-isa/appsec-metrics-sast/actions/workflows/ci.yml/badge.svg)](https://github.com/hel-isa/appsec-metrics-sast/actions/workflows/ci.yml)
+
 Turns raw SAST output (SARIF) into normalized **AppSec metrics** — findings by
 severity, by rule, by file, and by tool — so security posture can be tracked
 over time instead of read one scan at a time.
